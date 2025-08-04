@@ -1,0 +1,5 @@
+.env
+node_modules
+exports/*
+media/*
+.DS_Store
